@@ -44,7 +44,4 @@ Ziet u de juiste voortzetting voor Wit ?
 -->
 
 
-</div></details>
-
-
 
