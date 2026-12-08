@@ -1,5 +1,5 @@
 +++
-date = '2026-12-02T18:03:42+01:00'
+date = '2026-12-08T13:41:00+01:00'
 title = 'Per rubriek'
 featured_image = '/images/persection.jpg'
 weight = 10
@@ -33,6 +33,18 @@ weight = 10
 
 <h2><a name='articles'>Artikelen</a></h2>
 
+<!--
+.link articles/turk/index.md
+-->
+[De mechanische Turk]({{% relref "/articles/turk/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/turk/index.md");'>(artikel)</span>
+<!--
+.link articles/cheaters/index.md
+-->
+[The 7 Levels of Online Chess Cheaters]({{% relref "/articles/cheaters/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/cheaters/index.md");'>(artikel)</span>
+<!--
+.link articles/wc20263/index.md
+-->
+[Wereldkampioenschap 2026: 3e rustdag]({{% relref "/articles/wc20263/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/wc20263/index.md");'>(artikel)</span>
 <!--
 .link articles/wcc2/index.md
 -->
@@ -478,6 +490,10 @@ weight = 10
 <h2><a name='puzzles'>Puzzels</a></h2>
 
 <!--
+.link puzzles/deep6/index.md
+-->
+[Diep kijken in de stelling (6)]({{% relref "/puzzles/deep6/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/deep6/index.md");'>(puzzel)</span>
+<!--
 .link puzzles/yeswhitewins/index.md
 -->
 [Diep kijken in de stelling (5)]({{% relref "/puzzles/yeswhitewins/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/yeswhitewins/index.md");'>(puzzel)</span>
@@ -550,13 +566,13 @@ weight = 10
 -->
 [Torens versus Dame studies (7)]({{% relref "/puzzles/rqv7/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rqv7/index.md");'>(puzzel)</span>
 <!--
-.link puzzles/rvq5/index.md
--->
-[Torens versus Dame studies (5)]({{% relref "/puzzles/rvq5/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq5/index.md");'>(puzzel)</span>
-<!--
 .link puzzles/rvq6/index.md
 -->
 [Torens versus Dame studies (6)]({{% relref "/puzzles/rvq6/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq6/index.md");'>(puzzel)</span>
+<!--
+.link puzzles/rvq5/index.md
+-->
+[Torens versus Dame studies (5)]({{% relref "/puzzles/rvq5/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq5/index.md");'>(puzzel)</span>
 <!--
 .link puzzles/rvq4/index.md
 -->
@@ -566,13 +582,13 @@ weight = 10
 -->
 [Torens versus Dame studies (1)]({{% relref "/puzzles/rvq1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq1/index.md");'>(puzzel)</span>
 <!--
-.link puzzles/rvq3/index.md
--->
-[Torens versus Dame studies (3)]({{% relref "/puzzles/rvq3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq3/index.md");'>(puzzel)</span>
-<!--
 .link puzzles/rvq2/index.md
 -->
 [Torens versus Dame studies (2)]({{% relref "/puzzles/rvq2/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq2/index.md");'>(puzzel)</span>
+<!--
+.link puzzles/rvq3/index.md
+-->
+[Torens versus Dame studies (3)]({{% relref "/puzzles/rvq3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq3/index.md");'>(puzzel)</span>
 <!--
 .link puzzles/Sivanandan/index.md
 -->
@@ -602,6 +618,10 @@ weight = 10
 -->
 [Winnen van  uit een onmogelijke positie]({{% relref "/puzzles/queenvsqueen/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/queenvsqueen/index.md");'>(puzzel)</span>
 <!--
+.link puzzles/pion2/index.md
+-->
+[Basis pion eindspel 2]({{% relref "/puzzles/pion2/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/pion2/index.md");'>(puzzel)</span>
+<!--
 .link puzzles/pion3/index.md
 -->
 [Basis pion eindspel 3]({{% relref "/puzzles/pion3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/pion3/index.md");'>(puzzel)</span>
@@ -609,10 +629,6 @@ weight = 10
 .link puzzles/pion1/index.md
 -->
 [Basis pion eindspel 1]({{% relref "/puzzles/pion1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/pion1/index.md");'>(puzzel)</span>
-<!--
-.link puzzles/pion2/index.md
--->
-[Basis pion eindspel 2]({{% relref "/puzzles/pion2/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/pion2/index.md");'>(puzzel)</span>
 <!--
 .link puzzles/amazing/index.md
 -->

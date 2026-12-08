@@ -1,5 +1,5 @@
 +++
-date = '2026-12-02T18:03:42+01:00'
+date = '2026-12-08T13:41:00+01:00'
 title = 'Overzicht'
 featured_image = '/images/overview.jpg'
 weight = 10
@@ -9,6 +9,22 @@ weight = 10
 
 <h2>December 2026</h2>
 
+<!--
+.link puzzles/deep6/index.md
+-->
+[Diep kijken in de stelling (6)]({{% relref "/puzzles/deep6/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/deep6/index.md");'>(puzzel)</span>
+<!--
+.link articles/turk/index.md
+-->
+[De mechanische Turk]({{% relref "/articles/turk/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/turk/index.md");'>(artikel)</span>
+<!--
+.link articles/cheaters/index.md
+-->
+[The 7 Levels of Online Chess Cheaters]({{% relref "/articles/cheaters/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/cheaters/index.md");'>(artikel)</span>
+<!--
+.link articles/wc20263/index.md
+-->
+[Wereldkampioenschap 2026: 3e rustdag]({{% relref "/articles/wc20263/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/wc20263/index.md");'>(artikel)</span>
 <!--
 .link games/best2/index.md
 -->
@@ -542,13 +558,13 @@ weight = 10
 -->
 [Underpromotion]({{% relref "/articles/underpromotion/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/underpromotion/index.md");'>(artikel)</span>
 <!--
-.link articles/carlsengood2/index.md
--->
-[Waarom speelt Carlsen zo sterk? (deel 2)]({{% relref "/articles/carlsengood2/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/carlsengood2/index.md");'>(artikel)</span>
-<!--
 .link articles/carlsengood1/index.md
 -->
 [Waarom speelt Carlsen zo sterk? (deel 1)]({{% relref "/articles/carlsengood1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/carlsengood1/index.md");'>(artikel)</span>
+<!--
+.link articles/carlsengood2/index.md
+-->
+[Waarom speelt Carlsen zo sterk? (deel 2)]({{% relref "/articles/carlsengood2/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/carlsengood2/index.md");'>(artikel)</span>
 <!--
 .link games/einsteinoppenheimer/index.md
 -->

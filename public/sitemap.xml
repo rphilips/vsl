@@ -3,12 +3,12 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rphilips.github.io/vsl/overview/</loc>
-    <lastmod>2026-12-02T18:03:42+01:00</lastmod>
+    <lastmod>2026-12-08T13:41:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://rphilips.github.io/vsl/persection/</loc>
-    <lastmod>2026-12-02T18:03:42+01:00</lastmod>
+    <lastmod>2026-12-08T13:41:00+01:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -44,6 +44,26 @@
   </url><url>
     <loc>https://rphilips.github.io/vsl/contact/</loc>
     <lastmod>2026-02-21T16:32:03+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://rphilips.github.io/vsl/puzzles/deep6/</loc>
+    <lastmod>2026-12-08T13:32:51+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://rphilips.github.io/vsl/articles/turk/</loc>
+    <lastmod>2026-12-08T13:07:12+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://rphilips.github.io/vsl/articles/cheaters/</loc>
+    <lastmod>2026-12-08T12:51:41+01:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://rphilips.github.io/vsl/articles/wc20263/</loc>
+    <lastmod>2026-12-08T12:21:16+01:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
