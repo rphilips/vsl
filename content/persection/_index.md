@@ -1,5 +1,5 @@
 +++
-date = '2026-12-11T13:51:47+01:00'
+date = '2026-12-13T14:56:09+01:00'
 title = 'Per rubriek'
 featured_image = '/images/persection.jpg'
 weight = 10
@@ -37,6 +37,14 @@ weight = 10
 
 <h2><a name='articles'>Artikelen</a></h2>
 
+<!--
+.link articles/wheat/index.md
+-->
+[Rijstkorrels op het schaakbord]({{% relref "/articles/wheat/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/wheat/index.md");'>(artikel)</span>
+<!--
+.link articles/rankingchampions/index.md
+-->
+[Wie is de beste wereldkampioen?]({{% relref "/articles/rankingchampions/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/rankingchampions/index.md");'>(artikel)</span>
 <!--
 .link articles/wc2026gukesh/index.md
 -->
@@ -146,13 +154,13 @@ weight = 10
 -->
 [Hoe trainde Kasparov?]({{% relref "/articles/kasparovtrains/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/kasparovtrains/index.md");'>(artikel)</span>
 <!--
-.link articles/salesforce/index.md
--->
-[Het Fide 2026 wereldkampioenschap]({{% relref "/articles/salesforce/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/salesforce/index.md");'>(artikel)</span>
-<!--
 .link articles/howgames/index.md
 -->
 [Hoe selecteer ik partijen ?]({{% relref "/articles/howgames/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/howgames/index.md");'>(artikel)</span>
+<!--
+.link articles/salesforce/index.md
+-->
+[Het Fide 2026 wereldkampioenschap]({{% relref "/articles/salesforce/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/salesforce/index.md");'>(artikel)</span>
 <!--
 .link articles/kane/index.md
 -->
@@ -606,13 +614,13 @@ weight = 10
 -->
 [Torens versus Dame studies (4)]({{% relref "/puzzles/rvq4/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq4/index.md");'>(puzzel)</span>
 <!--
-.link puzzles/rvq1/index.md
--->
-[Torens versus Dame studies (1)]({{% relref "/puzzles/rvq1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq1/index.md");'>(puzzel)</span>
-<!--
 .link puzzles/rvq3/index.md
 -->
 [Torens versus Dame studies (3)]({{% relref "/puzzles/rvq3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq3/index.md");'>(puzzel)</span>
+<!--
+.link puzzles/rvq1/index.md
+-->
+[Torens versus Dame studies (1)]({{% relref "/puzzles/rvq1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq1/index.md");'>(puzzel)</span>
 <!--
 .link puzzles/rvq2/index.md
 -->
