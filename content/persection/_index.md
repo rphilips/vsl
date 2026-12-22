@@ -1,5 +1,5 @@
 +++
-date = '2026-12-13T14:56:09+01:00'
+date = '2026-12-22T18:02:31+01:00'
 title = 'Per rubriek'
 featured_image = '/images/persection.jpg'
 weight = 10
@@ -37,6 +37,14 @@ weight = 10
 
 <h2><a name='articles'>Artikelen</a></h2>
 
+<!--
+.link articles/gukeshgirl/index.md
+-->
+[Gukesh wint!]({{% relref "/articles/gukeshgirl/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/gukeshgirl/index.md");'>(artikel)</span>
+<!--
+.link articles/grandmother/index.md
+-->
+[Sindarov's grootmoeder]({{% relref "/articles/grandmother/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/grandmother/index.md");'>(artikel)</span>
 <!--
 .link articles/wheat/index.md
 -->
@@ -154,13 +162,13 @@ weight = 10
 -->
 [Hoe trainde Kasparov?]({{% relref "/articles/kasparovtrains/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/kasparovtrains/index.md");'>(artikel)</span>
 <!--
-.link articles/howgames/index.md
--->
-[Hoe selecteer ik partijen ?]({{% relref "/articles/howgames/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/howgames/index.md");'>(artikel)</span>
-<!--
 .link articles/salesforce/index.md
 -->
 [Het Fide 2026 wereldkampioenschap]({{% relref "/articles/salesforce/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/salesforce/index.md");'>(artikel)</span>
+<!--
+.link articles/howgames/index.md
+-->
+[Hoe selecteer ik partijen ?]({{% relref "/articles/howgames/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("articles/howgames/index.md");'>(artikel)</span>
 <!--
 .link articles/kane/index.md
 -->
@@ -598,6 +606,10 @@ weight = 10
 -->
 [Genrikh Kasparyan]({{% relref "/puzzles/kasparyan/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/kasparyan/index.md");'>(puzzel)</span>
 <!--
+.link puzzles/rvq6/index.md
+-->
+[Torens versus Dame studies (6)]({{% relref "/puzzles/rvq6/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq6/index.md");'>(puzzel)</span>
+<!--
 .link puzzles/rvq5/index.md
 -->
 [Torens versus Dame studies (5)]({{% relref "/puzzles/rvq5/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq5/index.md");'>(puzzel)</span>
@@ -606,21 +618,17 @@ weight = 10
 -->
 [Torens versus Dame studies (7)]({{% relref "/puzzles/rqv7/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rqv7/index.md");'>(puzzel)</span>
 <!--
-.link puzzles/rvq6/index.md
--->
-[Torens versus Dame studies (6)]({{% relref "/puzzles/rvq6/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq6/index.md");'>(puzzel)</span>
-<!--
 .link puzzles/rvq4/index.md
 -->
 [Torens versus Dame studies (4)]({{% relref "/puzzles/rvq4/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq4/index.md");'>(puzzel)</span>
 <!--
-.link puzzles/rvq3/index.md
--->
-[Torens versus Dame studies (3)]({{% relref "/puzzles/rvq3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq3/index.md");'>(puzzel)</span>
-<!--
 .link puzzles/rvq1/index.md
 -->
 [Torens versus Dame studies (1)]({{% relref "/puzzles/rvq1/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq1/index.md");'>(puzzel)</span>
+<!--
+.link puzzles/rvq3/index.md
+-->
+[Torens versus Dame studies (3)]({{% relref "/puzzles/rvq3/index.md" %}}) <span style='font-size: smaller;cursor: pointer' onclick='navigator.clipboard.writeText("puzzles/rvq3/index.md");'>(puzzel)</span>
 <!--
 .link puzzles/rvq2/index.md
 -->
