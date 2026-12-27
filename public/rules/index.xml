@@ -12,9 +12,16 @@
 			<copyright>Vrijschaker Landegem</copyright>
 		
 		
-			<lastBuildDate>Sat, 12 Sep 2026 18:17:52 +0200</lastBuildDate>
+			<lastBuildDate>Sun, 27 Dec 2026 14:59:29 +0100</lastBuildDate>
 		
 			<atom:link href="https://rphilips.github.io/vsl/rules/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Laten we een paar schaakregels herhalen ...</title>
+				<link>https://rphilips.github.io/vsl/rules/recap/</link>
+				<pubDate>Sun, 27 Dec 2026 14:59:29 +0100</pubDate>
+				<guid>https://rphilips.github.io/vsl/rules/recap/</guid>
+				<description>&lt;!--&#xA;.image image.jpg&#xA;--&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/vsl/rules/recap/image.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;De regels van het schaken zijn best complex en soms zijn er zo van deze details die we uit het oog verliezen.&lt;/p&gt;&#xA;&lt;p&gt;Daarom deze video in kwisvorm. Gewoon even testen of we het allemaal wel zo goed weten.&lt;/p&gt;&#xA;&lt;!--&#xA;.yt iXYycTvjt6A&#xA;--&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/iXYycTvjt6A?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Je kan de video ook bekijken op &lt;a href=&#34;https://www.dropbox.com/scl/fi/0tyl1a5y53jwjxfd870oq/Legal_or_Illegal_11_Chess_Moves_That_Look_Like_C.mp4?rlkey=hsxf7yy45lbabaxcfuab0p20p&amp;amp;dl=0&#34;&gt;dropbox&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Gelijk spel</title>
 				<link>https://rphilips.github.io/vsl/rules/remise/</link>
